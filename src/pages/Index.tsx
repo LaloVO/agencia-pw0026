@@ -4,11 +4,11 @@ import { Helmet } from 'react-helmet-async';
 import { useSiteUser } from '@/hooks/useSiteUser';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
-import MarcelaHero from '@/components/home/MarcelaHero';
-import MarcelaServices from '@/components/home/MarcelaServices';
-import MarcelaDivision from '@/components/home/MarcelaDivision';
-import MarcelaProperties from '@/components/home/MarcelaProperties';
-import MarcelaProfile from '@/components/home/MarcelaProfile';
+import AgentHero from '@/components/home/AgentHero';
+import AgentServices from '@/components/home/AgentServices';
+import AgentDivision from '@/components/home/AgentDivision';
+import AgentProperties from '@/components/home/AgentProperties';
+import AgentProfile from '@/components/home/AgentProfile';
 
 const Index = () => {
   const { site } = useSiteUser();
@@ -44,11 +44,11 @@ const Index = () => {
       <Navbar />
 
       <main id="inicio">
-        <MarcelaHero />
-        <MarcelaServices />
-        <MarcelaDivision />
-        <MarcelaProperties />
-        <MarcelaProfile />
+        <AgentHero />
+        <AgentServices />
+        <AgentDivision />
+        <AgentProperties />
+        <AgentProfile />
       </main>
 
       <Footer />

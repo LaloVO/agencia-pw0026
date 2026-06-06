@@ -12,7 +12,7 @@ const SkeletonCard = () => (
   </div>
 );
 
-const MarcelaProperties = () => {
+const AgentProperties = () => {
   const sectionRef = useRef<HTMLElement>(null);
   const [isVisible, setIsVisible] = useState(false);
   const { properties, isLoading } = useProperties({ limit: 6 });
@@ -82,4 +82,4 @@ const MarcelaProperties = () => {
   );
 };
 
-export default MarcelaProperties;
+export default AgentProperties;

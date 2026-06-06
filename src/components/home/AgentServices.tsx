@@ -9,7 +9,7 @@ interface ServiceItem {
   color: string;
 }
 
-const MarcelaServices = () => {
+const AgentServices = () => {
   const [visible, setVisible] = useState(false);
   const ref = useRef<HTMLDivElement>(null);
 
@@ -124,4 +124,4 @@ const MarcelaServices = () => {
   );
 };
 
-export default MarcelaServices;
+export default AgentServices;

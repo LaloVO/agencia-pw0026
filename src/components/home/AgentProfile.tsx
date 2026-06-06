@@ -2,7 +2,7 @@ import { useSiteUser } from '@/hooks/useSiteUser';
 import { MessageSquare, Mail, Phone, Calendar } from 'lucide-react';
 import { useEffect, useRef, useState } from 'react';
 
-const MarcelaProfile = () => {
+const AgentProfile = () => {
   const { user } = useSiteUser();
   const [visible, setVisible] = useState(false);
   const ref = useRef<HTMLDivElement>(null);
@@ -16,7 +16,7 @@ const MarcelaProfile = () => {
     return () => observer.disconnect();
   }, []);
 
-  const advisorName = user?.nombre_usuario || 'Marcela Gámez';
+  const advisorName = user?.nombre_usuario || 'Asesor Demo';
   const advisorEmail = user?.email_usuario || 'contacto@inmobiliariaintegral.com';
   const advisorPhone = user?.telefono_usuario || '8442791434';
   const advisorImage = user?.imagen_perfil_usuario || 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=800&auto=format&fit=crop';
@@ -24,7 +24,7 @@ const MarcelaProfile = () => {
   // Format WhatsApp Link
   const cleanedPhone = advisorPhone.replace(/\D/g, '');
   const finalPhone = cleanedPhone.startsWith('52') ? cleanedPhone : `52${cleanedPhone}`;
-  const whatsappMsg = encodeURIComponent('Hola Marcela, vi tu sitio web y me gustaría recibir asesoría inmobiliaria.');
+  const whatsappMsg = encodeURIComponent('Hola Asesor Demo, vi tu sitio web y me gustaría recibir asesoría inmobiliaria.');
   const whatsappUrl = `https://wa.me/${finalPhone}?text=${whatsappMsg}`;
 
   return (
@@ -107,4 +107,4 @@ const MarcelaProfile = () => {
   );
 };
 
-export default MarcelaProfile;
+export default AgentProfile;
